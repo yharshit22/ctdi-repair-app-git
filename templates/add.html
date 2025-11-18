@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Repair Job - CTDI Repair</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="brand">
+                    <h1>CTDI Repair</h1>
+                    <p>Add New Repair Job</p>
+                </div>
+                <div class="header-actions">
+                    <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
+                        <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                    <a href="{{ url_for('index') }}" class="btn btn-secondary">Back to List</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="container">
+                <div class="form-container">
+                    {% with messages = get_flashed_messages(with_categories=true) %}
+                        {% if messages %}
+                            {% for category, message in messages %}
+                                <div class="alert alert-{{ category }}">{{ message }}</div>
+                            {% endfor %}
+                        {% endif %}
+                    {% endwith %}
+
+                    <form method="POST" action="{{ url_for('add_post') }}" class="repair-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer" class="form-label">Customer Name *</label>
+                                <input type="text" id="customer" name="customer" class="form-input" 
+                                       placeholder="Enter customer name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="device" class="form-label">Device *</label>
+                                <input type="text" id="device" name="device" class="form-input" 
+                                       placeholder="Enter device model" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="status" class="form-label">Status *</label>
+                                <select id="status" name="status" class="form-select" required>
+                                    <option value="">Select status</option>
+                                    {% for status in statuses %}
+                                        <option value="{{ status }}">{{ status }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="date_received" class="form-label">Date Received</label>
+                                <input type="date" id="date_received" name="date_received" class="form-input">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="issue" class="form-label">Issue Description</label>
+                            <textarea id="issue" name="issue" class="form-textarea" 
+                                      placeholder="Describe the issue or problem (max 200 characters)"
+                                      maxlength="200" rows="4"></textarea>
+                            <div class="character-count">
+                                <span id="issue-count">0</span>/200 characters
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Create Repair Job</button>
+                            <a href="{{ url_for('index') }}" class="btn btn-secondary">Cancel</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    <script>
+        // Character counter for issue description
+        document.getElementById('issue').addEventListener('input', function() {
+            const count = this.value.length;
+            document.getElementById('issue-count').textContent = count;
+            
+            if (count >= 200) {
+                document.getElementById('issue-count').style.color = 'var(--error)';
+            } else {
+                document.getElementById('issue-count').style.color = 'var(--text-secondary)';
+            }
+        });
+
+        // Prevent future dates for date_received
+        document.getElementById('date_received').addEventListener('change', function() {
+            const selectedDate = new Date(this.value);
+            const today = new Date();
+            today.setHours(0, 0, 0, 0);
+            
+            if (selectedDate > today) {
+                alert('Date received cannot be in the future');
+                this.value = '';
+            }
+        });
+    </script>
+</body>
+</html>

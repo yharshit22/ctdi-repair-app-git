@@ -1,0 +1,92 @@
+2025-11-18 12:50:07,786 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 12:50:07,786 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-11-18 12:51:01,812 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:01] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-18 12:51:01,820 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:01] "GET /login HTTP/1.1" 200 -
+2025-11-18 12:51:02,062 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-18 12:51:10,737 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:10] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-18 12:51:10,750 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:10] "GET / HTTP/1.1" 200 -
+2025-11-18 12:51:11,026 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:11] "GET /static/css/main.css HTTP/1.1" 200 -
+2025-11-18 12:51:11,080 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:11] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-11-18 12:51:39,575 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 12:51:39,575 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-11-18 12:51:39,712 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:39] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-18 12:51:39,719 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:39] "GET /login HTTP/1.1" 200 -
+2025-11-18 12:51:55,157 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:55] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-18 12:51:55,487 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:55] "GET / HTTP/1.1" 200 -
+2025-11-18 12:51:55,537 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:55] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:51:55,742 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:51:55] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:52:08,366 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:08] "GET /add HTTP/1.1" 200 -
+2025-11-18 12:52:08,487 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:08] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:52:08,626 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:08] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:52:48,372 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:48] "[32mPOST /add HTTP/1.1[0m" 302 -
+2025-11-18 12:52:48,678 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:48] "GET / HTTP/1.1" 200 -
+2025-11-18 12:52:49,005 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:49] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:52:49,006 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:49] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:52:59,227 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:59] "GET /add HTTP/1.1" 200 -
+2025-11-18 12:52:59,542 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:59] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:52:59,544 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:52:59] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:53:47,042 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:53:47] "[32mPOST /add HTTP/1.1[0m" 302 -
+2025-11-18 12:53:47,353 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:53:47] "GET / HTTP/1.1" 200 -
+2025-11-18 12:53:47,695 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:53:47] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:53:47,697 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:53:47] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:54:03,308 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:03] "GET /edit/1 HTTP/1.1" 200 -
+2025-11-18 12:54:03,618 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:03] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:54:03,633 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:03] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:54:09,477 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:09] "[32mPOST /edit/1 HTTP/1.1[0m" 302 -
+2025-11-18 12:54:09,481 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:09] "GET / HTTP/1.1" 200 -
+2025-11-18 12:54:09,731 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:09] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:54:09,809 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:09] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:54:31,289 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:31] "GET /?q=harshit&status=&start_date=&end_date= HTTP/1.1" 200 -
+2025-11-18 12:54:31,309 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:31] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:54:31,537 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:54:31] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:57:43,376 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 12:57:43,377 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-11-18 12:57:53,987 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:57:53] "GET /export HTTP/1.1" 200 -
+2025-11-18 12:57:56,960 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:57:56] "GET / HTTP/1.1" 200 -
+2025-11-18 12:57:57,305 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:57:57] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 12:57:57,331 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:57:57] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 12:57:59,460 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 12:57:59] "GET /export?q=&status=&start_date=&end_date= HTTP/1.1" 200 -
+2025-11-18 16:25:28,141 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-18 16:25:28,142 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-11-18 16:25:41,807 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:41] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-18 16:25:41,824 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:41] "GET /login HTTP/1.1" 200 -
+2025-11-18 16:25:41,930 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-11-18 16:25:49,674 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-18 16:25:49,694 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:49] "GET / HTTP/1.1" 200 -
+2025-11-18 16:25:49,773 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:49] "GET /static/js/main.js HTTP/1.1" 200 -
+2025-11-18 16:25:49,774 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 16:25:49] "GET /static/css/main.css HTTP/1.1" 200 -
+2025-11-18 16:52:22,127 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.81:5000
+2025-11-18 16:52:22,127 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-11-18 16:52:22,127 INFO werkzeug  * Restarting with stat
+2025-11-18 16:52:22,681 WARNING werkzeug  * Debugger is active!
+2025-11-18 16:52:22,683 INFO werkzeug  * Debugger PIN: 897-569-329
+2025-11-18 17:07:42,705 INFO werkzeug [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.29.81:5000
+2025-11-18 17:07:42,705 INFO werkzeug [33mPress CTRL+C to quit[0m
+2025-11-18 17:07:42,706 INFO werkzeug  * Restarting with stat
+2025-11-18 17:07:43,111 WARNING werkzeug  * Debugger is active!
+2025-11-18 17:07:43,114 INFO werkzeug  * Debugger PIN: 897-569-329
+2025-11-18 17:07:50,989 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:50] "GET / HTTP/1.1" 200 -
+2025-11-18 17:07:51,056 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:51] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 17:07:51,056 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:51] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 17:07:51,870 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:51] "GET / HTTP/1.1" 200 -
+2025-11-18 17:07:51,885 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:51] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 17:07:51,887 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:51] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 17:07:52,509 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:52] "GET / HTTP/1.1" 200 -
+2025-11-18 17:07:52,524 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 17:07:52,526 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:52] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 17:07:52,944 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:52] "GET / HTTP/1.1" 200 -
+2025-11-18 17:07:52,961 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:52] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 17:07:52,964 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:52] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -
+2025-11-18 17:07:53,429 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:53] "GET / HTTP/1.1" 200 -
+2025-11-18 17:07:53,443 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:53] "[36mGET /static/css/main.css HTTP/1.1[0m" 304 -
+2025-11-18 17:07:53,446 INFO werkzeug 127.0.0.1 - - [18/Nov/2025 17:07:53] "[36mGET /static/js/main.js HTTP/1.1[0m" 304 -

@@ -125,7 +125,8 @@
                                 <tbody>
                                     {% for repair in repairs %}
                                         <tr class="repair-row">
-                                            <td class="repair-id">#{{ repair.id }}</td>
+                                            
+                                            <td class="repair-id">{{ loop.index }}</td>
                                             <td class="repair-customer">{{ repair.customer }}</td>
                                             <td class="repair-device">{{ repair.device }}</td>
                                             <td class="repair-issue">
